@@ -200,10 +200,11 @@
 "accompagner"
 ],
 "אשם": [
-"être coupable"
+"acclimater"
 ],
 "אתה": [
-"venir"
+"améliorer",
+"perfectionner"
 ],
 "באש": [
 "puer"
@@ -784,10 +785,12 @@
 "être augmenté"
 ],
 "הוגנב": [
-"être dérobé"
+"être passé en contrebande",
+"être introduit en contrebande"
 ],
 "הודאג": [
-"s'inquiéter"
+"être rendu inquiet",
+"être préoccupé"
 ],
 "הווריד": [
 "faire rosir"
@@ -978,8 +981,9 @@
 "s'identifier"
 ],
 "הזדיין": [
-"se munir",
-"se satisfaire"
+"s'armer",
+"se munir de",
+"se faire baiser"
 ],
 "הזדקן": [
 "vieillir"
@@ -1088,7 +1092,9 @@
 "serrer"
 ],
 "היוון": [
-"mettre en majuscule"
+"actualiser",
+"capitaliser",
+"convertir en capital"
 ],
 "היטגן": [
 "se faire frire"
@@ -1229,7 +1235,8 @@
 "localiser"
 ],
 "הנדס": [
-"ingénier",
+"concevoir",
+"élaborer",
 "mesurer"
 ],
 "הנחה": [
@@ -1343,7 +1350,7 @@
 "donner"
 ],
 "העדה": [
-"ornaer",
+"orner",
 "enlever"
 ],
 "העדין": [
@@ -1504,7 +1511,8 @@
 "rassembler"
 ],
 "הקטיר": [
-"offrir en fumée"
+"faire brûler de l'encens",
+"offrir de l'encens"
 ],
 "הקים": [
 "ériger",
@@ -1749,9 +1757,10 @@
 "s'intégrer"
 ],
 "השתלח": [
-"critiquer",
-"excéder",
-"envoyer"
+"s'en prendre à",
+"vitupérer",
+"se déchaîner",
+"être envoyé"
 ],
 "השתלט": [
 "prendre le contrôle",
@@ -1825,9 +1834,10 @@
 "se lier d'amitié"
 ],
 "התחדד": [
-"se raser",
-"se faire couper les cheveux",
-"s'aiguiser"
+"s'aiguiser",
+"s'affiner",
+"se préciser",
+"se faire couper les cheveux"
 ],
 "התחדש": [
 "se renouveler",
@@ -2110,7 +2120,7 @@
 "זבל": [
 "enclore",
 "résider",
-"déménager"
+"habiter avec"
 ],
 "זגזג": [
 "zigzaguer",
@@ -2150,9 +2160,9 @@
 "distiller"
 ],
 "זמבר": [
-"posséder",
-"défaire",
-"écraser"
+"écraser",
+"battre",
+"humilier"
 ],
 "זמם-pa": [
 "planifier",
@@ -2169,7 +2179,7 @@
 ],
 "זע": [
 "bouger",
-"déplacer"
+"se déplacer"
 ],
 "זעם": [
 "être furieux",
@@ -2223,9 +2233,10 @@
 "envahir"
 ],
 "חובר": [
-"être joint",
-"être connecté",
-"être attaché"
+"être relié",
+"être assemblé",
+"être rédigé",
+"être composé"
 ],
 "חולל": [
 "danser",
@@ -2247,7 +2258,8 @@
 "imprimer"
 ],
 "חוקק-pu": [
-"être légiféré"
+"être adopté",
+"être inscrit dans la loi"
 ],
 "חזה": [
 "prévoir",
@@ -2373,7 +2385,7 @@
 "sculpter"
 ],
 "חצרץ": [
-"sonner du cor"
+"sonner de la trompette"
 ],
 "חקק": [
 "légiférer",
@@ -2451,9 +2463,9 @@
 "filer"
 ],
 "טולטל": [
-"être déplacé",
-"être transféré",
-"être jeté"
+"être secoué",
+"être ballotté",
+"être déplacé"
 ],
 "טונף": [
 "être sali"
@@ -2546,7 +2558,7 @@
 ],
 "ייגה": [
 "attrister",
-"chagrinker",
+"chagriner",
 "contrarier"
 ],
 "יידע": [
@@ -2875,8 +2887,9 @@
 "épiler"
 ],
 "מרמר": [
-"ressentir de l'amertume",
-"émouvoir"
+"aigrir",
+"rendre amer",
+"éprouver de l’amertume"
 ],
 "מרפק": [
 "coudoyer"
@@ -3136,7 +3149,8 @@
 "devenir chaud"
 ],
 "נכס-pa": [
-"acheter"
+"acheter un bien immobilier",
+"acquérir une propriété"
 ],
 "נכס-pa-2": [
 "tuer"
@@ -3281,7 +3295,7 @@
 ],
 "סינגר": [
 "défendre",
-"plaidoyer"
+"plaider pour"
 ],
 "סינן": [
 "filtrer",
@@ -3308,7 +3322,8 @@
 "s'oindre"
 ],
 "סכך": [
-"se couvrir"
+"couvrir",
+"protéger"
 ],
 "סכר": [
 "endiguer",
@@ -3356,8 +3371,9 @@
 "partir"
 ],
 "סרבל": [
-"mettre des overalls",
-"compliquer"
+"compliquer",
+"alourdir",
+"enfiler une salopette"
 ],
 "סרטט": [
 "dessiner",
@@ -3396,7 +3412,7 @@
 "se vêtir"
 ],
 "עטן": [
-"emballer des olives"
+"mettre les olives en cuve"
 ],
 "עטר": [
 "entourer",
@@ -3433,7 +3449,8 @@
 "assommer"
 ],
 "עיפש": [
-"se couvrir de mousse",
+"moisir",
+"se couvrir de moisissure",
 "se décomposer"
 ],
 "עיקר": [
@@ -3496,7 +3513,7 @@
 "aspirer"
 ],
 "ערל": [
-"interdire"
+"considérer comme interdit"
 ],
 "ערסל": [
 "balancer",
@@ -3620,9 +3637,10 @@
 "cogner"
 ],
 "פעפע": [
-"faire bouillir",
-"chanter",
-"pénétrer"
+"pénétrer",
+"bouillonner",
+"pétiller",
+"s'infiltrer"
 ],
 "פצה": [
 "ouvrir la bouche"
@@ -3748,8 +3766,8 @@
 "réussir"
 ],
 "צלף": [
-"fouetter",
-"lancer"
+"tirer au fusil de précision",
+"fouetter"
 ],
 "צמצם": [
 "atténuer",
@@ -3811,7 +3829,8 @@
 "être vexé"
 ],
 "קונסל": [
-"être annulé"
+"être ostracisé",
+"être boycotté"
 ],
 "קוצץ": [
 "être coupé",
@@ -3890,7 +3909,8 @@
 "vexer"
 ],
 "קינן": [
-"nier"
+"nicher",
+"faire son nid"
 ],
 "קיער": [
 "creuser",
@@ -3998,8 +4018,9 @@
 "être aménagé"
 ],
 "רוכך": [
-"s'adoucir",
-"se ramollir"
+"être adouci",
+"être assoupli",
+"être ramolli"
 ],
 "רומם-pi": [
 "élever",
@@ -4363,8 +4384,9 @@
 "être en paix"
 ],
 "שקלל": [
-"l'emporter",
-"prévaloir"
+"pondérer",
+"calculer une moyenne pondérée",
+"prendre en compte"
 ],
 "שקע": [
 "couler",
@@ -4715,8 +4737,8 @@
 "se conduire"
 ],
 "התנחשל": [
-"se déchaîner",
-"se raviser"
+"déferler",
+"se déchaîner"
 ],
 "התניע": [
 "démarrer"
@@ -4892,8 +4914,9 @@
 "être appris"
 ],
 "נקר": [
+"picorer",
 "percer",
-"gratter"
+"crever les yeux"
 ],
 "נקרא": [
 "être lu",
@@ -6239,7 +6262,10 @@
 "קוטב": [
 "être polarisé"
 ],
-"קוקו": [],
+"קוקו": [
+"hachurer",
+"tracer en pointillés"
+],
 "קורב": [
 "être rapproché",
 "être offert en sacrifice"
@@ -6262,7 +6288,10 @@
 "קרם": [
 "former une croûte"
 ],
-"קרקס": [],
+"קרקס": [
+"ridiculiser",
+"battre à plate couture"
+],
 "ראין": [
 "interviewer"
 ],
@@ -6400,7 +6429,9 @@
 "entasser",
 "empiler"
 ],
-"עמלן": [],
+"עמלן": [
+"amidonner"
+],
 "ענין": [
 "intéresser",
 "concerner"
@@ -6416,8 +6447,12 @@
 "être engraissé",
 "être gavé"
 ],
-"פורז": [],
-"פטרל": [],
+"פורז": [
+"être exagéré"
+],
+"פטרל": [
+"patrouiller"
+],
 "פיחם": [
 "noircir",
 "charbonner"
@@ -6460,7 +6495,10 @@
 "insérer",
 "intercaler"
 ],
-"תבנת": [],
+"תבנת": [
+"mettre en forme selon un modèle",
+"mouler"
+],
 "תוגמל": [
 "être récompensé",
 "être rétribué"
@@ -6481,7 +6519,9 @@
 "être mis en marche",
 "être exploité"
 ],
-"תישר": [],
+"תישר": [
+"laisser un pourboire"
+],
 "תמלל": [
 "transcrire",
 "mettre par écrit"
@@ -6538,8 +6578,9 @@
 "être trompé"
 ],
 "בותר": [
-"être découpé",
-"être démembré"
+"être sectionné",
+"être coupé",
+"être déconnecté"
 ],
 "בחל": [
 "être écœuré",
@@ -6549,13 +6590,20 @@
 "déprimer",
 "attrister"
 ],
-"ביטן": [],
+"ביטן": [
+"bétonner"
+],
 "בישם": [
 "parfumer",
 "embaumer"
 ],
-"בנאם": [],
-"ברמן": [],
+"בנאם": [
+"internationaliser"
+],
+"ברמן": [
+"travailler comme barman",
+"servir au bar"
+],
 "בשל": [
 "cuire",
 "cuisiner",
@@ -6591,7 +6639,10 @@
 "être roulé",
 "être mis en mouvement"
 ],
-"גולון": [],
+"גולון": [
+"être galvanisé",
+"être zingué"
+],
 "גולל": [
 "faire rouler",
 "rouler",
@@ -6605,8 +6656,8 @@
 "être dénoyauté"
 ],
 "גומד": [
-"être rapetissé",
-"être miniaturisé"
+"être minimisé",
+"être rapetissé"
 ],
 "גונב": [
 "être volé",
@@ -6632,20 +6683,23 @@
 "galvaniser",
 "zinguer"
 ],
-"גמא": [],
+"גמא": [
+"boire à grandes gorgées",
+"parcourir"
+],
 "גנדר": [
 "parer",
 "embellir"
 ],
 "געגע": [
-"faire regretter",
-"rendre nostalgique"
+"cancaner"
 ],
 "אוכלס": [
 "être peuplé"
 ],
 "אוכן": [
-"être calibré"
+"être localisé",
+"être géolocalisé"
 ],
 "אוכסן": [
 "être entreposé",
@@ -6674,27 +6728,34 @@
 "étanchéifier"
 ],
 "איכן": [
-"calibrer"
+"localiser",
+"géolocaliser"
 ],
 "אירס": [
 "fiancer"
 ],
-"אכלל": [],
+"אכלל": [
+"généraliser",
+"raisonner par induction"
+],
 "אכף": [
 "imposer",
 "faire appliquer",
 "contraindre"
 ],
 "אכשר": [
-"autoriser",
+"rendre casher",
 "approuver",
-"confirmer"
+"autoriser"
 ],
 "אלחש": [
-"chuchoter",
-"murmurer"
+"anesthésier",
+"insensibiliser"
 ],
-"אנפף": [],
+"אנפף": [
+"nasiller",
+"parler du nez"
+],
 "אפנן": [
 "moduler"
 ],
@@ -6705,9 +6766,18 @@
 "אפשט": [
 "simplifier"
 ],
-"אצל": [],
-"אקלם": [],
-"אשפר": [],
+"אצל": [
+"mettre de côté",
+"réserver",
+"prélever une part de"
+],
+"אקלם": [
+"acclimater"
+],
+"אשפר": [
+"assurer la cure du béton",
+"apprêter un tissu"
+],
 "בוזר": [
 "être dispersé",
 "être décentralisé"
@@ -6720,7 +6790,9 @@
 "être mis en scène",
 "être réalisé"
 ],
-"בונאם": [],
+"בונאם": [
+"être internationalisé"
+],
 "בוקבק": [
 "être mis en bouteille"
 ],
@@ -6737,8 +6809,9 @@
 "être lacéré"
 ],
 "הובקע": [
-"être fendu",
-"être percé"
+"être marqué",
+"être percé",
+"être fendu"
 ],
 "הוברג": [
 "être vissé",
@@ -6763,8 +6836,8 @@
 "être tiré au sort"
 ],
 "הודבר": [
-"être parlé",
-"être discuté"
+"être éradiqué",
+"être exterminé"
 ],
 "הודגם": [
 "être démontré",
@@ -6789,8 +6862,14 @@
 "être édité",
 "être publié"
 ],
-"הוון": [],
-"הוזח": [],
+"הוון": [
+"être capitalisé",
+"être actualisé"
+],
+"הוזח": [
+"être déplacé",
+"être décalé"
+],
 "הוזרם": [
 "être acheminé",
 "être déversé"
@@ -6891,7 +6970,8 @@
 "être illustré"
 ],
 "הומטר": [
-"être arrosé"
+"être déversé",
+"être lancé en pluie"
 ],
 "הומלך": [
 "être intronisé"
@@ -6985,8 +7065,7 @@
 "être lancé"
 ],
 "הופרט": [
-"être détaillé",
-"être énuméré"
+"être privatisé"
 ],
 "הופרש": [
 "être sécrété",
@@ -7009,8 +7088,7 @@
 "être mis en marche"
 ],
 "הוקדם": [
-"être avancé",
-"être promu"
+"être avancé"
 ],
 "הוקהה": [
 "être émoussé"
@@ -7036,8 +7114,8 @@
 "être rendu mousseux"
 ],
 "הוקרא": [
-"être lu",
-"être appelé"
+"être lu à haute voix",
+"être proclamé"
 ],
 "הורגע": [
 "être calmé",
@@ -7056,7 +7134,8 @@
 "être courbé"
 ],
 "הורץ": [
-"être précipité",
+"être exécuté",
+"être lancé",
 "être accéléré"
 ],
 "הורתח": [
@@ -7085,8 +7164,9 @@
 "être revêtu"
 ],
 "דורדר": [
+"être dégradé",
 "être aggravé",
-"empirer"
+"être précipité"
 ],
 "דיבב": [
 "faire parler",
@@ -7096,10 +7176,12 @@
 "échantillonner",
 "modéliser"
 ],
-"דיהן": [],
+"דיהן": [
+"graisser",
+"huiler"
+],
 "דיוש": [
-"fouler",
-"battre"
+"pédaler"
 ],
 "דיקר": [
 "poignarder",
@@ -7109,14 +7191,17 @@
 "fertiliser",
 "enrichir"
 ],
-"דפרס": [],
+"דפרס": [
+"déprimer",
+"démoraliser"
+],
 "האליל": [
 "idolâtrer",
 "déifier"
 ],
 "האניש": [
-"rendre malade",
-"aggraver"
+"humaniser",
+"personnifier"
 ],
 "הבכיר": [
 "produire précocement",
@@ -7128,7 +7213,7 @@
 ],
 "הבריך": [
 "marcotter",
-"greffer"
+"faire agenouiller"
 ],
 "הגלה": [
 "exiler",
@@ -7147,16 +7232,16 @@
 "lancer à toute vitesse"
 ],
 "הדלה": [
-"hisser",
-"extraire"
+"palisser",
+"tuteurer"
 ],
 "הדמים": [
 "immobiliser",
 "réduire au silence"
 ],
 "הואכל": [
-"être consumé",
-"être rongé"
+"être nourri",
+"être alimenté"
 ],
 "הואפל": [
 "être obscurci",
@@ -7171,7 +7256,8 @@
 "être souligné"
 ],
 "הובלע": [
-"être englouti",
+"être avalé",
+"être absorbé",
 "être insinué"
 ],
 "הובע": [
@@ -7186,7 +7272,10 @@
 "resserrer",
 "opprimer"
 ],
-"הצריד": [],
+"הצריד": [
+"enrouer",
+"rendre rauque"
+],
 "הצריח": [
 "faire crier"
 ],
@@ -7195,40 +7284,61 @@
 "purger"
 ],
 "הקצין": [
-"radicaliser",
-"rendre extrême"
+"se radicaliser",
+"radicaliser"
 ],
 "הקרים": [
 "recouvrir de crème"
 ],
-"הקריץ": [],
+"הקריץ": [
+"faire un clin d'œil",
+"inventer",
+"découper à l'emporte-pièce"
+],
 "הרעים": [
 "faire tonner",
 "gronder"
 ],
-"הרצין": [],
+"הרצין": [
+"devenir sérieux",
+"rendre sérieux"
+],
 "הרקיד": [
 "faire danser",
 "faire sautiller"
 ],
-"השביז": [],
-"השטנקר": [],
-"השכין": [
-"installer",
-"faire habiter"
+"השביז": [
+"démoraliser",
+"déprimer"
 ],
-"השמיל": [],
+"השטנקר": [
+"moucharder",
+"cafarder"
+],
+"השכין": [
+"faire régner",
+"instaurer",
+"installer"
+],
+"השמיל": [
+"virer à gauche",
+"se déplacer vers la gauche"
+],
 "השניא": [
 "faire détester",
 "rendre odieux"
 ],
-"השפיט": [],
+"השפיט": [
+"mettre à sa botte",
+"humilier"
+],
 "השתבץ": [
 "s'insérer",
 "être affecté"
 ],
 "השתגר": [
-"se lancer",
+"devenir courant",
+"passer dans l'usage",
 "être lancé"
 ],
 "השתדך": [
@@ -7291,13 +7401,17 @@
 "être enfilé",
 "être inséré"
 ],
-"הושחם": [],
+"הושחם": [
+"être doré",
+"être bruni"
+],
 "הושכח": [
 "être oublié"
 ],
 "הושלש": [
-"être divisé en trois",
-"être triplé"
+"être confié à un tiers",
+"être déposé chez un tiers",
+"être divisé en trois"
 ],
 "הושמץ": [
 "être diffamé",
@@ -7307,10 +7421,14 @@
 "être calmé",
 "être apaisé"
 ],
-"הושר": [],
+"הושר": [
+"être fait tomber",
+"être perdu"
+],
 "הושרה": [
 "être induit",
-"être imprégné"
+"être instauré",
+"être mis à tremper"
 ],
 "הותז": [
 "être éclaboussé",
@@ -7338,8 +7456,7 @@
 "être détaché"
 ],
 "הותרם": [
-"être donné",
-"être versé"
+"être sollicité pour un don"
 ],
 "הזדוג": [
 "s'accoupler",
@@ -7349,7 +7466,11 @@
 "ramper",
 "se traîner"
 ],
-"הזדכה": [],
+"הזדכה": [
+"se faire rembourser",
+"recevoir un avoir",
+"restituer du matériel"
+],
 "הזדכך": [
 "s'affiner",
 "se purifier"
@@ -7367,13 +7488,20 @@
 "crier",
 "appeler au secours"
 ],
-"הזדרגג": [],
+"הזדרגג": [
+"se faire baiser"
+],
 "הזחיל": [
 "faire ramper"
 ],
-"הזיח": [],
+"הזיח": [
+"déplacer",
+"décaler",
+"indenter"
+],
 "הזקין": [
-"faire vieillir"
+"vieillir",
+"prendre de l'âge"
 ],
 "הזקיף": [
 "redresser",
@@ -7384,12 +7512,12 @@
 "ensemencer"
 ],
 "החשה": [
-"faire taire",
-"réduire au silence"
+"se taire",
+"garder le silence"
 ],
 "החשיד": [
-"incriminer",
-"accuser"
+"rendre suspect",
+"faire soupçonner"
 ],
 "הטרים": [
 "anticiper",
@@ -7416,8 +7544,9 @@
 "honorer"
 ],
 "הישיר": [
-"redresser",
-"rectifier"
+"diriger",
+"regarder droit",
+"redresser"
 ],
 "היתמם": [
 "faire l’innocent",
@@ -7437,7 +7566,9 @@
 "agrafer",
 "coudre à grands points"
 ],
-"הכליר": [],
+"הכליר": [
+"chlorer"
+],
 "הכרית": [
 "éradiquer",
 "exterminer",
@@ -7470,9 +7601,8 @@
 "faire pousser"
 ],
 "הנגיד": [
-"déclarer",
-"annoncer",
-"rapporter"
+"opposer",
+"mettre en contraste"
 ],
 "הניס": [
 "faire fuir",
@@ -7534,8 +7664,9 @@
 "s'annexer"
 ],
 "הסתרבל": [
-"enfiler une salopette",
-"se compliquer"
+"s'embrouiller",
+"se compliquer",
+"s'envelopper"
 ],
 "הסתרח": [
 "s'étendre",
@@ -7557,8 +7688,9 @@
 "décapiter"
 ],
 "העתיר": [
-"supplier",
-"implorer"
+"prodiguer",
+"combler",
+"prier"
 ],
 "הפליק": [
 "gifler",
@@ -7615,7 +7747,11 @@
 "se recroqueviller",
 "se blottir"
 ],
-"הצטעף": [],
+"הצטעף": [
+"se voiler",
+"s'envelopper d'un voile",
+"s'embuer"
+],
 "הצטעצע": [
 "se pomponner",
 "se faire beau"
@@ -7624,22 +7760,26 @@
 "crier",
 "s'écrier"
 ],
-"הצמיג": [],
+"הצמיג": [
+"rendre visqueux"
+],
 "התאנח": [
 "soupirer",
 "gémir"
 ],
 "התבאס": [
-"déprimer",
-"se sentir déprimé"
+"être déçu",
+"se démoraliser",
+"déprimer"
 ],
 "התבאר": [
 "s’éclaircir",
 "devenir clair"
 ],
 "התבדה": [
-"se tromper",
-"se révéler dans l’erreur"
+"se révéler faux",
+"être démenti",
+"se tromper"
 ],
 "התבדל": [
 "se séparer",
@@ -7657,6 +7797,8 @@
 "se ridiculiser"
 ],
 "התבית": [
+"se diriger vers",
+"se focaliser sur",
 "se domestiquer"
 ],
 "התבלגן": [
@@ -7664,7 +7806,7 @@
 "se dérégler"
 ],
 "התברגן": [
-"se bourgeoisifier"
+"s'embourgeoiser"
 ],
 "התברדק": [
 "se désorganiser"
@@ -7672,12 +7814,19 @@
 "התגבן": [
 "cailler"
 ],
-"התגדר": [],
+"התגדר": [
+"se targuer de",
+"se prévaloir de",
+"se retrancher"
+],
 "התגון": [
 "se diversifier",
 "varier"
 ],
-"התגלץ׳": [],
+"התגלץ׳": [
+"glisser",
+"se laisser glisser"
+],
 "התגלש": [
 "surfer",
 "glisser"
@@ -7717,8 +7866,8 @@
 "s’équiper"
 ],
 "התחור": [
-"s’éclaircir",
-"devenir clair"
+"pâlir",
+"blêmir"
 ],
 "התחיב": [
 "s’engager",
@@ -7770,8 +7919,9 @@
 "craindre"
 ],
 "התחתך": [
-"se couper",
-"être coupé"
+"se croiser",
+"se recouper",
+"se couper"
 ],
 "התיגע": [
 "s'épuiser",
@@ -7814,7 +7964,7 @@
 "se faire beau"
 ],
 "התיפיף": [
-"faire le beau",
+"jouer les belles âmes",
 "se donner le beau rôle"
 ],
 "התישן": [
@@ -7829,7 +7979,10 @@
 "התיתם": [
 "devenir orphelin"
 ],
-"התכדר": [],
+"התכדר": [
+"se couvrir",
+"s'assombrir"
+],
 "התכהה": [
 "s'assombrir",
 "devenir terne"
@@ -7845,8 +7998,9 @@
 "se boutonner"
 ],
 "התלבן": [
-"blanchir",
-"devenir blanc"
+"s'éclaircir",
+"être clarifié",
+"blanchir"
 ],
 "התלהם": [
 "s'emporter",
@@ -7877,6 +8031,7 @@
 "se dénuder"
 ],
 "התערסל": [
+"se blottir",
 "se balancer"
 ],
 "התערער": [
@@ -7922,7 +8077,10 @@
 "être horrifié",
 "être épouvanté"
 ],
-"התפלק": [],
+"התפלק": [
+"échapper",
+"sortir par inadvertance"
+],
 "התפנן": [
 "se détendre",
 "se prélasser"
@@ -7939,7 +8097,10 @@
 "se fendre",
 "éclater"
 ],
-"התפצלח": [],
+"התפצלח": [
+"voler en éclats",
+"se briser"
+],
 "התפקד": [
 "s'inscrire",
 "se faire recenser"
@@ -7973,7 +8134,10 @@
 "se rassembler",
 "s'amasser"
 ],
-"התלקלק": [],
+"התלקלק": [
+"flagorner",
+"flatter"
+],
 "התלקק": [
 "se lécher"
 ],
@@ -8019,9 +8183,14 @@
 "traîner"
 ],
 "התמרכז": [
+"se recentrer",
+"se concentrer",
 "se centraliser"
 ],
-"התמשכל": [],
+"התמשכל": [
+"s’instruire",
+"adopter les idées de la Haskala"
+],
 "התנגב": [
 "s'essuyer",
 "se sécher"
@@ -8058,6 +8227,8 @@
 "se dégonfler"
 ],
 "התעבר": [
+"tomber enceinte",
+"concevoir",
 "se mettre en colère"
 ],
 "התעגל": [
@@ -8085,13 +8256,22 @@
 "זיפת": [
 "goudronner"
 ],
-"זיקר": [],
-"זלף": [
-"asperger",
-"pulvériser"
+"זיקר": [
+"dresser",
+"hérisser"
 ],
-"זפזפ": [],
-"זרגג": [],
+"זלף": [
+"verser en filet",
+"faire goutter",
+"asperger"
+],
+"זפזפ": [
+"zapper"
+],
+"זרגג": [
+"baiser",
+"emmerder"
+],
 "חוטא": [
 "être désinfecté",
 "être stérilisé"
@@ -8119,7 +8299,7 @@
 "être immunisé"
 ],
 "חוקק": [
-"être légiféré",
+"être adopté",
 "être gravé"
 ],
 "חותל": [
@@ -8167,8 +8347,8 @@
 "exciter sexuellement"
 ],
 "חשבן": [
-"régler ses comptes",
-"demander des comptes"
+"calculer",
+"tenir compte de"
 ],
 "חשך": [
 "retenir",
@@ -8187,8 +8367,8 @@
 "s’allonger sur le dos"
 ],
 "התפשל": [
-"échouer",
-"se planter"
+"se retrousser",
+"se relever"
 ],
 "התקדר": [
 "s’assombrir",
@@ -8198,7 +8378,10 @@
 "s’émousser",
 "s’user"
 ],
-"התקוצ׳ץ׳": [],
+"התקוצ׳ץ׳": [
+"se froisser",
+"se chiffonner"
+],
 "התקזז": [
 "se compenser",
 "se déduire"
@@ -8226,7 +8409,10 @@
 "se creuser",
 "se bomber vers l’intérieur"
 ],
-"התקרזל": [],
+"התקרזל": [
+"se friser",
+"se boucler"
+],
 "התקרצף": [
 "se frotter",
 "se récurer"
@@ -8248,7 +8434,10 @@
 "se stratifier",
 "se couvrir d’une couche"
 ],
-"התרבע": [],
+"התרבע": [
+"s'étaler",
+"s'installer confortablement"
+],
 "התרוח": [
 "s’étendre",
 "se détendre"
@@ -8262,9 +8451,8 @@
 "se mouiller"
 ],
 "התרים": [
-"donner",
-"verser",
-"contribuer"
+"collecter des dons",
+"solliciter des dons"
 ],
 "התריע": [
 "avertir",
@@ -8308,7 +8496,7 @@
 "être entretenu"
 ],
 "טופטף": [
-"être aspergé goutte à goutte"
+"être versé goutte à goutte"
 ],
 "טורפד": [
 "être torpillé",
@@ -8325,12 +8513,18 @@
 "viser",
 "régler le tir"
 ],
-"טיכס": [],
+"טיכס": [
+"élaborer",
+"combiner"
+],
 "טימא": [
 "souiller",
 "rendre impur"
 ],
-"טכסס": [],
+"טכסס": [
+"manigancer",
+"comploter"
+],
 "טמא": [
 "être impur"
 ],
@@ -8338,9 +8532,12 @@
 "abrutir",
 "engourdir"
 ],
-"טקבק": [],
+"טקבק": [
+"commenter en ligne"
+],
 "טקטק": [
 "faire tic-tac",
+"exécuter rapidement",
 "taper"
 ],
 "טרד": [
@@ -8349,7 +8546,7 @@
 ],
 "טרלל": [
 "rendre fou",
-"dérailler"
+"exaspérer"
 ],
 "יוחד": [
 "être désigné",
@@ -8360,7 +8557,7 @@
 "naître"
 ],
 "יוסף": [
-"être ajouté"
+"être réévalué"
 ],
 "יוער": [
 "être reboisé"
@@ -8385,7 +8582,9 @@
 "ייהד": [
 "judaïser"
 ],
-"ייסף": [],
+"ייסף": [
+"réévaluer"
+],
 "ייקר": [
 "renchérir",
 "augmenter le prix de"
@@ -8407,15 +8606,20 @@
 "כופתר": [
 "être boutonné"
 ],
-"כורטס": [],
+"כורטס": [
+"recevoir un billet",
+"être fiché"
+],
 "כורסם": [
 "être rongé",
 "être grignoté"
 ],
-"כידן": [],
+"כידן": [
+"mettre la baïonnette au canon"
+],
 "כייל": [
 "calibrer",
-"mesurer"
+"étalonner"
 ],
 "כינר": [
 "jouer de la harpe"
@@ -8438,14 +8642,21 @@
 "se couvrir",
 "couvrir ses arrières"
 ],
-"כעכע": [],
+"כעכע": [
+"se racler la gorge"
+],
 "כפתר-pa": [
 "boutonner"
 ],
 "כרבל": [
+"envelopper",
+"emmailloter",
 "câliner"
 ],
-"כרטס": [],
+"כרטס": [
+"délivrer un billet",
+"établir une fiche"
+],
 "כרכר": [
 "danser",
 "tournoyer"
@@ -8455,8 +8666,7 @@
 "broyer"
 ],
 "לוהק": [
-"être distribué dans un rôle",
-"être auditionné"
+"être choisi pour un rôle"
 ],
 "לוטף": [
 "être caressé",
@@ -8480,7 +8690,10 @@
 "murmurer"
 ],
 "ליחף": [],
-"לקלק": [],
+"לקלק": [
+"lécher",
+"lécher les bottes"
+],
 "מדרג": [
 "classer",
 "hiérarchiser"
@@ -8503,7 +8716,11 @@
 "נארז": [
 "être emballé"
 ],
-"נבוך": [],
+"נבוך": [
+"être embarrassé",
+"être perplexe",
+"être déconcerté"
+],
 "נבחש": [
 "être remué",
 "être mélangé"
@@ -8513,7 +8730,10 @@
 "être fendu",
 "éclater"
 ],
-"נבר": [],
+"נבר": [
+"fouiller",
+"farfouiller"
+],
 "נגזם": [
 "être taillé",
 "être élagué"
@@ -8554,8 +8774,8 @@
 "être détruit"
 ],
 "נוצר-pu": [
-"être gardé",
-"être protégé"
+"être christianisé",
+"être converti au christianisme"
 ],
 "נוקד": [
 "être ponctué",
@@ -8566,8 +8786,9 @@
 "être saigné"
 ],
 "נושל": [
-"être arraché",
-"être détaché"
+"être dépossédé",
+"être privé",
+"être évincé"
 ],
 "נותח": [
 "être opéré",
@@ -8606,8 +8827,7 @@
 "être enveloppé"
 ],
 "נלבש": [
-"être porté",
-"être vêtu"
+"être porté"
 ],
 "נלחש": [
 "être chuchoté",
@@ -8643,7 +8863,9 @@
 "consulter",
 "prendre conseil"
 ],
-"נמען": [],
+"נמען": [
+"être adressé"
+],
 "נמצץ": [
 "être sucé"
 ],
@@ -8716,7 +8938,6 @@
 "être mis à l’écart"
 ],
 "מוחשב": [
-"être calculé",
 "être informatisé"
 ],
 "מוין": [
@@ -8733,7 +8954,7 @@
 "faire fondre"
 ],
 "מוען": [
-"être refusé"
+"être adressé"
 ],
 "מוצה": [
 "être épuisé",
@@ -8756,9 +8977,14 @@
 "faire mourir"
 ],
 "מידר": [
+"exclure",
+"mettre à l’écart",
 "compartimenter"
 ],
-"מינח": [],
+"מינח": [
+"créer des termes",
+"définir des termes"
+],
 "מינן": [
 "doser",
 "répartir"
@@ -8768,12 +8994,12 @@
 "fonder"
 ],
 "מיצק": [
-"couler",
-"mouler"
+"solidifier",
+"raffermir"
 ],
 "מיתג": [
-"marquer",
-"étiqueter"
+"donner une image de marque",
+"marquer"
 ],
 "מלח": [
 "saler"
@@ -8871,7 +9097,11 @@
 "encorner",
 "charger"
 ],
-"ניג׳ס": [],
+"ניג׳ס": [
+"importuner",
+"harceler",
+"casser les pieds"
+],
 "ניגף": [
 "être vaincu",
 "être frappé"
@@ -8900,10 +9130,14 @@
 "abaisser",
 "diminuer"
 ],
-"ניפס": [],
+"ניפס": [
+"tirer une bouffée",
+"fumer un joint"
+],
 "נישל": [
-"faire tomber",
-"perdre"
+"déposséder",
+"priver",
+"évincer"
 ],
 "ניתז": [
 "être éclaboussé",
@@ -8979,13 +9213,14 @@
 "s'ouvrir"
 ],
 "נפקע": [
-"être exproprié",
-"être annulé",
-"se rompre"
+"se rompre",
+"éclater",
+"expirer"
 ],
 "נפרט": [
-"être détaillé",
-"être énuméré"
+"être changé en monnaie",
+"être pincé",
+"être joué"
 ],
 "נפרס": [
 "être étalé",
@@ -9037,7 +9272,10 @@
 "נקטל": [
 "être tué"
 ],
-"נקטם": [],
+"נקטם": [
+"être coupé",
+"être tronqué"
+],
 "נקטף": [
 "être cueilli",
 "être récolté"
@@ -9051,16 +9289,17 @@
 "se rider"
 ],
 "נקנק": [
-"se défiler",
-"se dégonfler"
+"malmener",
+"harceler",
+"épuiser"
 ],
 "נקצץ": [
 "être coupé",
 "être haché"
 ],
 "נקצר": [
-"se raccourcir",
-"être raccourci"
+"être moissonné",
+"être récolté"
 ],
 "נרחץ": [
 "se laver",
@@ -9166,8 +9405,8 @@
 "être aveuglé"
 ],
 "סונדל": [
-"être chaussé",
-"être sandalisé"
+"être entravé",
+"être immobilisé"
 ],
 "סונור": [
 "être ébloui",
@@ -9211,12 +9450,10 @@
 "être nivelé"
 ],
 "פוסל": [
-"être disqualifié",
-"être invalidé"
+"être sculpté"
 ],
 "פוסק": [
-"être interrompu",
-"être arrêté"
+"être ponctué"
 ],
 "פוצח": [
 "être cassé",
@@ -9224,12 +9461,12 @@
 "être résolu"
 ],
 "פוצץ-pu": [
-"être bombardé",
-"être mitraillé"
+"être fait exploser",
+"être dynamité"
 ],
 "פוצץ-pu-2": [
-"être bombardé",
-"être mitraillé"
+"être fait exploser",
+"être dynamité"
 ],
 "פורק": [
 "être démonté",
@@ -9260,22 +9497,28 @@
 "cabrioler"
 ],
 "פיחת": [
-"réduire",
-"diminuer"
+"dévaluer",
+"déprécier",
+"réduire"
 ],
 "פיטם": [
 "engraisser",
 "gaver"
 ],
-"פייד": [],
+"פייד": [
+"vaporiser",
+"évaporer"
+],
 "פייח": [
 "couvrir de suie",
 "noircir de suie"
 ],
-"פינן": [],
+"פינן": [
+"faire plaisir",
+"régaler"
+],
 "פירז": [
-"exagérer",
-"abuser"
+"démilitariser"
 ],
 "פירק-pi": [
 "démonter",
@@ -9358,8 +9601,8 @@
 ],
 "סרסר": [
 "servir d’intermédiaire",
-"courtiser",
-"proxénétiser"
+"faire du courtage",
+"faire du proxénétisme"
 ],
 "עברת": [
 "hébraïser"
@@ -9375,9 +9618,8 @@
 "être digéré"
 ],
 "עוקר": [
-"être arraché",
-"être déraciné",
-"être éliminé"
+"être stérilisé",
+"être castré"
 ],
 "עורב": [
 "être mélangé",
@@ -9420,8 +9662,13 @@
 "béer",
 "ouvrir grand"
 ],
-"פצלח": [],
-"פצמר": [],
+"פצלח": [
+"fracasser",
+"casser en morceaux"
+],
+"פצמר": [
+"bombarder au mortier"
+],
 "פצפץ": [
 "crépit­er",
 "pétiller"
@@ -9456,7 +9703,10 @@
 "צומק": [
 "être rétréci"
 ],
-"צונתר": [],
+"צונתר": [
+"être cathétérisé",
+"être sondé"
+],
 "צופף": [
 "entasser",
 "serrer",
@@ -9482,9 +9732,17 @@
 "rétrécir",
 "ratatiner"
 ],
-"צ׳יפח": [],
-"צנתר": [],
-"צ׳קמק": [],
+"צ׳יפח": [
+"gifler"
+],
+"צנתר": [
+"cathétériser",
+"sonder"
+],
+"צ׳קמק": [
+"ratatiner",
+"froisser"
+],
 "צרצר": [
 "striduler",
 "gazouiller"
@@ -9494,7 +9752,10 @@
 "être établi",
 "être renforcé"
 ],
-"קווקו": [],
+"קווקו": [
+"être hachuré",
+"être tracé en pointillés"
+],
 "קוזז": [
 "être déduit",
 "se compenser"
@@ -9526,7 +9787,10 @@
 "קופל": [
 "être plié"
 ],
-"קוצ׳ץ׳": [],
+"קוצ׳ץ׳": [
+"froisser",
+"écraser"
+],
 "קטם": [
 "couper",
 "tronquer"
@@ -9543,20 +9807,41 @@
 "קיטב-pi": [
 "polariser"
 ],
-"קילח": [],
+"קילח": [
+"doucher",
+"donner une douche à"
+],
 "קירה": [
 "couvrir d’un toit"
 ],
-"קלטר": [],
-"קמבן": [],
-"קמבץ": [],
-"קמבק": [],
+"קלטר": [
+"râler",
+"se plaindre",
+"biner"
+],
+"קמבן": [
+"manigancer",
+"combiner",
+"arranger"
+],
+"קמבץ": [
+"coordonner les opérations"
+],
+"קמבק": [
+"faire son retour",
+"relancer"
+],
 "קפח": [
 "priver",
 "léser"
 ],
-"קרזל": [],
-"קרקף": [],
+"קרזל": [
+"friser",
+"boucler"
+],
+"קרקף": [
+"scalper"
+],
 "רגן": [
 "grogner",
 "murmurer"
@@ -9616,7 +9901,10 @@
 "chanter",
 "entonner"
 ],
-"ריפט": [],
+"ריפט": [
+"user",
+"effilocher"
+],
 "ריצץ": [
 "écraser",
 "fracasser"
@@ -9624,7 +9912,10 @@
 "רמזר": [
 "équiper de feux tricolores"
 ],
-"רפרר": [],
+"רפרר": [
+"faire référence à",
+"renvoyer à"
+],
 "רצע": [
 "percer",
 "transpercer"
@@ -9632,7 +9923,10 @@
 "רקק": [
 "cracher"
 ],
-"רשף": [],
+"רשף": [
+"jeter des étincelles",
+"étinceler"
+],
 "שוגל": [
 "être violé"
 ],
@@ -9665,7 +9959,7 @@
 "être calmé"
 ],
 "שוכל": [
-"être privé de ses enfants"
+"être croisé"
 ],
 "שוכן": [
 "être logé",
@@ -9680,7 +9974,8 @@
 "être expédié"
 ],
 "שולט": [
-"être imposé"
+"être équipé de panneaux",
+"être signalisé"
 ],
 "שולשל": [
 "être abaissé",
@@ -9698,7 +9993,10 @@
 "être mutilé",
 "être tailladé"
 ],
-"שוערך": [],
+"שוערך": [
+"être réévalué",
+"être revalorisé"
+],
 "שופד": [
 "être embroché",
 "être empalé"
@@ -9711,7 +10009,10 @@
 "allouer un budget",
 "budgéter"
 ],
-"תש": [],
+"תש": [
+"s'affaiblir",
+"se fatiguer"
+],
 "תשאל": [
 "interroger",
 "questionner"
@@ -9725,8 +10026,8 @@
 "être restauré"
 ],
 "שוקלל": [
-"être surpassé",
-"être vaincu"
+"être pondéré",
+"être pris en compte"
 ],
 "שוקם": [
 "être réhabilité",
@@ -9759,18 +10060,21 @@
 "entrelacer"
 ],
 "שיזף": [
-"bronz­er"
+"faire bronzer",
+"bronzer"
 ],
 "שילט": [
-"contrôler",
-"dominer"
+"signaliser",
+"équiper de panneaux"
 ],
 "שיקע": [
 "immerger",
 "enfoncer",
 "investir"
 ],
-"שיתך": [],
+"שיתך": [
+"corroder"
+],
 "שלהב": [
 "enflammer",
 "enthousiasmer"
@@ -9786,7 +10090,10 @@
 "dupliquer",
 "reproduire"
 ],
-"שפצר": [],
+"שפצר": [
+"améliorer",
+"bricoler"
+],
 "שרין": [
 "réserver",
 "blinder"
@@ -9797,7 +10104,7 @@
 ],
 "תבלן": [
 "assaisonner",
-"épic­er"
+"épicer"
 ],
 "תדרך": [
 "guider",
@@ -9809,8 +10116,7 @@
 "être coordonné"
 ],
 "תוארך": [
-"être prolongé",
-"être allongé"
+"être daté"
 ],
 "תובל-pu": [
 "être assaisonné",
@@ -9826,10 +10132,16 @@
 ],
 "תוזמן": [
 "être programmé",
-"être invité"
+"être synchronisé"
 ],
-"תוזמר": [],
-"תויר": [],
+"תוזמר": [
+"être orchestré",
+"être coordonné"
+],
+"תויר": [
+"être visité",
+"être parcouru"
+],
 "תוכנת": [
 "être programmé"
 ],
@@ -9856,8 +10168,9 @@
 "être canalisé"
 ],
 "תועתק": [
-"être copié",
-"être transféré"
+"être transcrit",
+"être translittéré",
+"être copié"
 ],
 "תופקד": [
 "être affecté"
@@ -9874,35 +10187,49 @@
 "être résumé"
 ],
 "תוקשר": [
-"être relié",
-"être mis en communication"
+"être communiqué",
+"être transmis"
 ],
 "תורץ": [
 "être justifié",
 "être excusé"
 ],
-"תושאל": [],
+"תושאל": [
+"être interrogé",
+"être questionné"
+],
 "תזמר": [
-"jouer de la musique",
-"tailler"
+"orchestrer",
+"coordonner"
 ],
 "תחבל": [
-"saboter"
+"manigancer",
+"ruser"
 ],
 "תחכם": [
 "sophistiquer",
 "perfectionner"
 ],
 "תיזז": [
-"déplacer"
+"faire courir",
+"harceler"
 ],
-"תיחח": [],
+"תיחח": [
+"ameublir",
+"aérer"
+],
 "תייר": [
 "visiter",
 "parcourir"
 ],
-"תכסס": [],
-"תכף": [],
+"תכסס": [
+"manigancer",
+"ruser"
+],
+"תכף": [
+"bâtir",
+"faufiler"
+],
 "תמחר": [
 "tarifer",
 "fixer le prix de"
@@ -9911,9 +10238,12 @@
 "motiver",
 "stimuler"
 ],
-"תסכת": [],
+"תסכת": [
+"adapter pour la radio"
+],
 "תסרט": [
-"filmer"
+"scénariser",
+"écrire le scénario de"
 ],
 "תעתק": [
 "copier",
@@ -10971,7 +11301,11 @@
 "piller",
 "saccager"
 ],
-"בלס": [],
+"בלס": [
+"s’empiffrer",
+"bâfrer",
+"engloutir"
+],
 "ברדק": [
 "désorganiser",
 "mettre en désordre"
@@ -12241,7 +12575,10 @@
 "épuiser",
 "presser"
 ],
-"מקלט": [],
+"מקלט": [
+"équiper d’abris",
+"construire des abris antiaériens"
+],
 "משכן": [
 "hypothéquer",
 "mettre en gage"
@@ -13431,7 +13768,9 @@
 "être frotté",
 "être écorché"
 ],
-"שטען": [],
+"שטען": [
+"transborder une cargaison"
+],
 "שיגל": [
 "violer",
 "abuser sexuellement"
@@ -13766,7 +14105,9 @@
 "bricoler",
 "faire des petits boulots"
 ],
-"חלמן": [],
+"חלמן": [
+"dorer au jaune d’œuf"
+],
 "חלש": [
 "s'affaiblir",
 "devenir faible"
@@ -13977,5 +14318,9 @@
 ],
 "נרגם": [
 "être lapidé"
+],
+"נדב": [
+"donner de bon gré",
+"faire don de"
 ]
 }

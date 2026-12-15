@@ -3,7 +3,9 @@
 
 Providers: Google Gemini when GEMINI_API_KEY is set (GEMINI_MODELS, comma-separated; one parallel worker per
 model so their free-tier quotas add up, a model retires when its daily quota is exhausted) and/or the local
-Codex CLI when CODEX_MODEL is set (e.g. gpt-6-luna; CODEX_EFFORT, default high; CODEX_JOBS parallel calls), otherwise
+Codex CLI when CODEX_MODEL is set (e.g. gpt-6-luna; CODEX_EFFORT, default high; CODEX_JOBS parallel calls) and/or the
+OpenCode CLI when OPENCODE_MODEL is set (e.g. opencode/deepseek-v4.1-flash-free; OPENCODE_JOBS parallel calls; web search
+only with OPENCODE_WEB=1), otherwise
 Cloudflare Workers AI (free tier: 10k neurons/day). Resumable: `--limit N` translates the N most frequent verbs.
 Verbs from Eran Tomer's list have no English gloss: they are translated from the vocalised Hebrew, with the
 French meanings of same-root verbs as context; the model may answer [] when unsure (cached, not retried).
@@ -144,6 +146,53 @@ def call_codex(payload, system=SYSTEM):
     return json.loads(m.group(0)) if m else {}
 
 
+OPENCODE_MODEL = os.environ.get("OPENCODE_MODEL")  # e.g. opencode/deepseek-v4.1-flash-free, via the `opencode` CLI
+OPENCODE_JOBS = int(os.environ.get("OPENCODE_JOBS", "3"))
+# The free gateway meters web search separately (a handful per hour, then 429 for ~1 h): off unless OPENCODE_WEB=1.
+OPENCODE_WEB = os.environ.get("OPENCODE_WEB") == "1"
+
+
+def call_opencode(payload, system=SYSTEM):
+    # The free tier answers 429 with a ~1 h retryAfter, but it is a rolling rate limit that usually clears within
+    # minutes: back off and retry, and only retire the worker after ~40 min of refusals.
+    for delay in (60, 120, 240, 480, 600, 600, 600, 0):
+        try:
+            return _call_opencode(payload, system)
+        except QuotaExhausted as e:
+            if not delay:
+                raise
+            print(f"  {e} — retrying in {delay} s", flush=True)
+            time.sleep(delay)
+
+
+def _call_opencode(payload, system):
+    opencode = shutil.which("opencode") or "opencode"
+    with tempfile.TemporaryDirectory() as d:  # empty workspace: the agent only answers
+        json.dump({"tools": {"websearch": OPENCODE_WEB, "webfetch": OPENCODE_WEB}}, open(os.path.join(d, "opencode.json"), "w"))
+        r = subprocess.run([opencode, "run", "-m", OPENCODE_MODEL, "--archived", "--format", "json",
+                            system + "\n\n" + json.dumps(payload, ensure_ascii=False)],
+                           cwd=d, capture_output=True, text=True, timeout=900)
+    texts = []
+    for line in r.stdout.splitlines():
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        if e.get("type") == "error":
+            err = e.get("error", {})
+            if err.get("status") == 429 or "limit" in str(err.get("type", "")):
+                raise QuotaExhausted(f"opencode {OPENCODE_MODEL}: {err.get('message', '')[:200]}")
+            raise RuntimeError(str(err)[:300])
+        if e.get("type") == "text":
+            texts.append(e["part"].get("text", ""))
+    if r.returncode and not texts:
+        raise RuntimeError((r.stderr or r.stdout).strip()[-300:])
+    # The agent may narrate before answering: the JSON object is in its last message.
+    text = next((t for t in reversed(texts) if "{" in t), "")
+    m = re.search(r"\{.*\}", text, re.S)
+    return json.loads(m.group(0)) if m else {}
+
+
 def call(token, account, payload):
     req = urllib.request.Request(
         f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{MODEL}",
@@ -168,8 +217,9 @@ def main():
     system = VERIFY_SYSTEM if verify else SYSTEM
     workers = [(m, lambda p, m=m: call_gemini(m, p, system)) for m in GEMINI_MODELS] if GEMINI_KEY else []
     workers += [(f"codex {CODEX_MODEL}", lambda p: call_codex(p, system))] * CODEX_JOBS if CODEX_MODEL else []
+    workers += [(OPENCODE_MODEL, lambda p: call_opencode(p, system))] * OPENCODE_JOBS if OPENCODE_MODEL else []
     if verify and not workers:
-        sys.exit("--verify needs GEMINI_API_KEY or CODEX_MODEL.")
+        sys.exit("--verify needs GEMINI_API_KEY, CODEX_MODEL or OPENCODE_MODEL.")
     token, account = (None, None) if workers else credentials()
     mt = json.load(open(MT)) if os.path.exists(MT) else {}
     verbs = json.load(open(DATA))["verbs"]
